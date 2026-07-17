@@ -1,0 +1,12 @@
+Al enviar la peticion POST del JSON:
+{
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
+
+La respuesta obtenida por parte del servidor es:
+{
+  "estado": "Datos recibidos",
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
